@@ -1,0 +1,24 @@
+# MATLAB
+*.asv
+*.m~
+slprj/
+codegen/
+
+# SOLIDWORKS temporary and backup files
+*.swo
+*.swp
+*.bak
+~$*
+
+# CFD temporary files
+*.tmp
+*.log
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
