@@ -25,6 +25,3 @@ The project investigates how different duct geometries and airflow configuration
 - Established the aftermarket brake cooling system concept.
 - Identified the two airflow configurations to investigate.
 - Established the initial software and simulation approach.
-
-## Project Status
-Phase 1 — Vehicle research and data collection.
